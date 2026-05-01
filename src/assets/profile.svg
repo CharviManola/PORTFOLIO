@@ -1,0 +1,25 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0%" stop-color="#B85CFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hair" x1="180" y1="160" x2="540" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D5BFF" />
+      <stop offset="1" stop-color="#E87DFF" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="720" rx="72" fill="#0F172A" />
+  <circle cx="360" cy="340" r="220" fill="url(#glow)" />
+  <path d="M256 492C256 404.25 316.25 340 392 340H430C505.75 340 566 404.25 566 492V520C566 534.807 554.807 546 540 546H266C251.193 546 240 534.807 240 520V492Z" fill="#111827" stroke="#3B82F6" stroke-width="8" />
+  <path d="M330 280C330 247.091 357.091 220 390 220C422.909 220 450 247.091 450 280C450 312.909 422.909 340 390 340C357.091 340 330 312.909 330 280Z" fill="#111827" stroke="#A78BFA" stroke-width="8" />
+  <path d="M316 334C316 326.268 322.268 320 330 320H450C457.732 320 464 326.268 464 334C464 410 446 458 420 458H360C334 458 316 410 316 334Z" fill="#111827" stroke="#8B5CF6" stroke-width="8" />
+  <path d="M248 368C248 352.745 259.745 341 275 341H300C315.255 341 327 352.745 327 368V394H248V368Z" fill="#111827" fill-opacity="0.92" />
+  <path d="M440 368C440 352.745 428.255 341 413 341H388C372.745 341 361 352.745 361 368V394H440V368Z" fill="#111827" fill-opacity="0.92" />
+  <circle cx="315" cy="276" r="10" fill="#FFFFFF" fill-opacity="0.87" />
+  <circle cx="445" cy="276" r="10" fill="#FFFFFF" fill-opacity="0.87" />
+  <path d="M340 320C348.837 320 356 327.163 356 336C356 344.837 348.837 352 340 352C331.163 352 324 344.837 324 336C324 327.163 331.163 320 340 320Z" fill="#7C3AED" />
+  <path d="M274 180C274 140 318 110 370 110C422 110 466 140 466 180V220H274V180Z" fill="url(#hair)" />
+  <rect x="180" y="520" width="360" height="60" rx="30" fill="rgba(99, 102, 241, 0.15)" />
+  <circle cx="360" cy="160" r="80" fill="rgba(248, 113, 255, 0.12)" />
+</svg>
